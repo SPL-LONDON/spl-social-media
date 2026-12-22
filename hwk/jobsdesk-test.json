@@ -1,16 +1,22 @@
 {
  "updated": "2026-12-22",
- "headline": "Starting 2026-12-23: Do myth-busting hooks hold viewers longer than warning hooks? Myth and warning hooks on alternate days (myth on 24 Dec, warning on 23 Dec), main and tip videos. Judged 2027-01-04.",
+ "status": "running",
  "current": {
   "id": "T1",
   "question": "Do myth-busting hooks hold viewers longer than warning hooks?",
   "start": "2026-12-23",
   "end": "2027-01-03",
-  "review": "2027-01-04"
- },
- "arms": {
+  "review": "2027-01-04",
+  "extended": null,
   "A": "Myth hooks",
-  "B": "Warning hooks"
+  "B": "Warning hooks",
+  "streams": [
+   "main",
+   "tip"
+  ]
  },
- "learned": []
+ "progress": null,
+ "last": null,
+ "changes": [],
+ "next": "Do question hooks hold viewers longer than statement hooks?"
 }
