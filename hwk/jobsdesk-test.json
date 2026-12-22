@@ -17,6 +17,7 @@
  },
  "progress": null,
  "last": null,
+ "angles": [],
  "changes": [],
- "next": "Do question hooks hold viewers longer than statement hooks?"
+ "next": "Which of our two strongest angles holds viewers longer?"
 }
