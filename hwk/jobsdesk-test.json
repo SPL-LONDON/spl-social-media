@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "status": "running",
  "current": {
   "id": "T1",
@@ -17,14 +17,14 @@
  },
  "progress": {
   "A": {
-   "n": 2,
-   "watch": 2.21,
-   "views": 222.0
+   "n": 4,
+   "watch": 2.69,
+   "views": 221.0
   },
   "B": {
-   "n": 2,
-   "watch": 2.95,
-   "views": 225.5
+   "n": 6,
+   "watch": 2.61,
+   "views": 180.7
   }
  },
  "last": null,
@@ -32,18 +32,36 @@
   {
    "angle": "prediction",
    "n": 2,
-   "watch": 3.75,
-   "views": 213.0,
+   "watch": 3.73,
+   "views": 214.5,
+   "reach": 210.0,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "angle": "us_vs_them",
+   "n": 1,
+   "watch": 2.94,
+   "views": 86.0,
    "reach": 0.0,
    "shares": 0,
    "saves": 0
   },
   {
+   "angle": "hidden_cost",
+   "n": 5,
+   "watch": 2.78,
+   "views": 159.0,
+   "reach": 1.8,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "angle": "how_to",
-   "n": 1,
-   "watch": 3.46,
-   "views": 229.0,
-   "reach": 221.0,
+   "n": 2,
+   "watch": 2.78,
+   "views": 223.0,
+   "reach": 111.5,
    "shares": 5,
    "saves": 0
   },
@@ -52,16 +70,16 @@
    "n": 2,
    "watch": 2.52,
    "views": 223.5,
-   "reach": 189.0,
+   "reach": 220.0,
    "shares": 0,
    "saves": 0
   },
   {
    "angle": "one_person",
-   "n": 1,
-   "watch": 2.08,
-   "views": 207.0,
-   "reach": 162.0,
+   "n": 2,
+   "watch": 2.37,
+   "views": 216.0,
+   "reach": 103.5,
    "shares": 0,
    "saves": 0
   },
@@ -69,36 +87,36 @@
    "angle": "myth_reality",
    "n": 1,
    "watch": 2.03,
-   "views": 230.0,
-   "reach": 0.0,
+   "views": 231.0,
+   "reach": 223.0,
    "shares": 0,
    "saves": 0
   },
   {
    "angle": "insider",
-   "n": 1,
-   "watch": 1.9,
-   "views": 207.0,
-   "reach": 0.0,
+   "n": 3,
+   "watch": 1.99,
+   "views": 212.7,
+   "reach": 68.7,
    "shares": 0,
    "saves": 0
   }
  ],
  "style": {
-  "since": "2026-12-26",
+  "since": "2026-12-25",
   "rows": [
    {
     "stream": "main",
-    "style": "Vox paper collage",
+    "style": "Vox collage",
     "old": {
-     "n": 14,
-     "watch": 2.84,
-     "views": 222
+     "n": 15,
+     "watch": 2.75,
+     "views": 214
     },
     "new": {
-     "n": 0,
-     "watch": 0,
-     "views": 0
+     "n": 1,
+     "watch": 2.94,
+     "views": 86
     },
     "verdict": "too early"
    },
@@ -106,14 +124,14 @@
     "stream": "tip",
     "style": "Kinetic board",
     "old": {
-     "n": 15,
-     "watch": 2.64,
+     "n": 16,
+     "watch": 2.61,
      "views": 202
     },
     "new": {
-     "n": 0,
-     "watch": 0,
-     "views": 0
+     "n": 3,
+     "watch": 2.36,
+     "views": 217
     },
     "verdict": "too early"
    },
@@ -121,29 +139,14 @@
     "stream": "demo",
     "style": "App screens",
     "old": {
-     "n": 13,
-     "watch": 1.99,
+     "n": 14,
+     "watch": 1.94,
      "views": 215
     },
     "new": {
-     "n": 0,
-     "watch": 0,
-     "views": 0
-    },
-    "verdict": "too early"
-   },
-   {
-    "stream": "clip",
-    "style": "Vox paper collage",
-    "old": {
-     "n": 14,
-     "watch": 2.86,
-     "views": 224
-    },
-    "new": {
-     "n": 0,
-     "watch": 0,
-     "views": 0
+     "n": 3,
+     "watch": 2.45,
+     "views": 225
     },
     "verdict": "too early"
    }
